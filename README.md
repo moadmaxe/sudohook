@@ -12,6 +12,12 @@ one.
 
 ![The SudoHook home page](docs/screenshots/home.jpg)
 
+![Week calendar](docs/screenshots/calendar-week.jpg)
+
+| Month | On a phone |
+|---|---|
+| ![Month calendar](docs/screenshots/calendar-month.jpg) | <img src="docs/screenshots/phone.jpg" alt="On a phone" width="260"> |
+
 ## What it does
 
 It posts to Instagram, Facebook Pages, Threads, YouTube, TikTok, LinkedIn, Pinterest, X, Bluesky, Mastodon, Discord
