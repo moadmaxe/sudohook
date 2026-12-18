@@ -1,0 +1,10 @@
+# docker compose up -d   then open http://localhost:8787 (or your APP_URL behind https, see README.md)
+services:
+  sudohook:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8787:8787"
+    env_file: .env          # copy .env.example to .env first
+    volumes:
+      - ./data:/data        # database, files and the token key: back this folder up

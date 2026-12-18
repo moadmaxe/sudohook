@@ -1,0 +1,25 @@
+{
+  "name": "sudohook",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler d1 migrations apply sudohook --local && wrangler dev --port 8787",
+    "selfhost": "node scripts/selfhost.mjs",
+    "typecheck": "tsc --noEmit",
+    "storage:setup": "node scripts/setup-storage.mjs",
+    "deploy": "wrangler d1 migrations apply sudohook --remote && wrangler deploy",
+    "test": "node test/networks.mjs && node test/more-networks.mjs && node test/easy-networks.mjs && node test/gate.mjs && node test/billing.mjs && node test/storage.mjs && node test/smoke.mjs && node test/signin.mjs && node test/ai.mjs && node test/roles.mjs && node test/admin.mjs"
+  },
+  "dependencies": {
+    "hono": "^4"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4",
+    "typescript": "^5",
+    "wrangler": "^4"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.12"
+  }
+}

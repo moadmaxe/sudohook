@@ -1,0 +1,11 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env
+.env.*
+!.env.example
+*key*.txt
+*token*.json
+*secret*.json
+data/
+PROGRESS.md

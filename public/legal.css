@@ -1,0 +1,24 @@
+/* Privacy and terms: the same look as the rest of the site, made for reading. */
+:root{--bg:#faf8f5;--card:#fff;--line:#e7e2da;--text:#1f1c19;--muted:#5c554d;--link:#9c4a17;--g1:rgba(240,168,120,.3);--g2:rgba(236,128,150,.16);--g3:rgba(150,138,235,.16)}
+:root.dark{--bg:#1b1b1e;--card:#29292d;--line:#3a3a40;--text:#d9d7d2;--muted:#a8a5a0;--link:#dcae8f;--g1:rgba(207,154,120,.13);--g2:rgba(180,100,135,.11);--g3:rgba(112,108,190,.13)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:0 16px 40px;font:16px/1.65 "Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);
+  background:radial-gradient(520px 380px at 0% 0%,var(--g1),transparent 70%),radial-gradient(520px 380px at 100% 0%,var(--g3),transparent 70%),radial-gradient(600px 420px at 70% 100%,var(--g2),transparent 70%),var(--bg);background-attachment:fixed}
+header,main,footer{max-width:46rem;margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
+.logo{display:inline-flex;align-items:center;gap:9px;color:var(--text);text-decoration:none;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.logo img{width:32px;height:32px}
+.langs{display:flex;gap:4px}
+.langs button{font:inherit;font-size:14px;border:0;background:none;color:var(--muted);padding:4px 8px;border-radius:8px;cursor:pointer}
+.langs button[aria-pressed="true"]{color:var(--text);font-weight:700;background:var(--card);box-shadow:0 0 0 1px var(--line)}
+main{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:36px 44px 40px}
+h1{font-size:32px;line-height:1.15;letter-spacing:-.02em;margin:0 0 4px}
+h2{font-size:19px;line-height:1.3;margin:30px 0 8px}
+p,ul{margin:0 0 12px}
+ul{padding-left:20px}li{margin-bottom:6px}
+.date{color:var(--muted);font-size:14px;margin-bottom:20px}
+.callout{border:1px solid var(--line);border-left:4px solid var(--link);border-radius:12px;padding:14px 18px;background:var(--bg);scroll-margin-top:16px}
+a{color:var(--link);text-underline-offset:2px;overflow-wrap:anywhere}
+footer{display:flex;flex-wrap:wrap;gap:6px 18px;padding:18px 4px 0;font-size:14px;color:var(--muted)}
+html[lang="fr"] [lang="en"]:not(button),html:not([lang="fr"]) [lang="fr"]:not(button){display:none}
+@media (max-width:600px){body{padding:0 10px 28px}main{padding:24px 18px 28px;border-radius:16px}h1{font-size:27px}}

@@ -1,0 +1,7 @@
+# Local development / tests: copy to .dev.vars (never commit .dev.vars). Type each value yourself.
+LOCAL=1                 # test mode: demo workspace, practice network, emails kept in an outbox
+TOKEN_KEY=              # 64 hex characters: node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+DEFAULT_PLAN=free       # the tests expect new workspaces on the free plan
+# Network developer apps (docs/networks.md). Leave empty the ones you don't use.
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=

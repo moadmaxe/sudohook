@@ -1,0 +1,32 @@
+{
+  "name": "sudohook",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": true,
+  // Instance settings. Secrets (TOKEN_KEY, network app secrets, RESEND_API_KEY...) go in `wrangler secret put NAME`
+  // online, or in .dev.vars / .env locally. See README.md and docs/networks.md.
+  "vars": {
+    "APP_URL": "",              // your public https address, e.g. https://social.example.com
+    "CONTACT_EMAIL": "",        // reply-to address for emails, e.g. contact@example.com
+    "MAIL_FROM": "",            // e.g. "SudoHook <hello@example.com>" (a domain verified in Resend)
+    "DEFAULT_PLAN": "team",     // plan of new workspaces: free, essentials or team (team = biggest limits)
+    "SIGNUP_EMAILS": "",        // who may sign up: your own email first; "*" = anyone (needs RESEND_API_KEY for codes)
+    "TESTER_EMAILS": "",        // accounts that may use networks listed in WAITING_NETWORKS / HIDDEN_NETWORKS
+    "WAITING_NETWORKS": "",     // e.g. "instagram,facebook,threads" while Meta reviews your app (empty = all open)
+    "HIDDEN_NETWORKS": "",      // networks hidden from the picker (empty = none)
+    "META_APP_ID": "",          // public ids of your own Meta app (docs/networks.md)
+    "INSTAGRAM_CONFIG_ID": "",
+    "FACEBOOK_CONFIG_ID": "",
+    "THREADS_APP_ID": ""
+  },
+  "preview_urls": false,
+  "assets": { "directory": "public", "binding": "ASSETS", "run_worker_first": true },
+  // Create them with `npx wrangler d1 create sudohook` and `npx wrangler kv namespace create FILES`,
+  // then paste the two ids below.
+  "d1_databases": [
+    { "binding": "DB", "database_name": "sudohook", "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID", "migrations_dir": "migrations" }
+  ],
+  // Files are kept in KV (free, 1 GB). R2 or Backblaze B2 can be used instead (README).
+  "kv_namespaces": [{ "binding": "FILES", "id": "REPLACE_WITH_YOUR_KV_NAMESPACE_ID" }],
+  "triggers": { "crons": ["* * * * *"] }
+}
