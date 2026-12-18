@@ -1,3 +1,5 @@
+![SudoHook: plan once, post everywhere](docs/hero.jpg)
+
 # SudoHook
 
 SudoHook is a social media scheduler. You write a post once, pick the networks, and it goes out at the time you
@@ -8,17 +10,7 @@ I'm not a developer. I'm a creator and a design student. I decided what the app 
 screen, and the code was written by AI (Claude) following my directions, one feature at a time, with tests for each
 one.
 
-![Week calendar](docs/screenshots/calendar-week.jpg)
-
-| Month | Comments | Phone |
-|---|---|---|
-| ![Month](docs/screenshots/calendar-month.jpg) | ![Comments](docs/screenshots/comments.jpg) | ![Phone](docs/screenshots/phone.jpg) |
-
-| Home page | Connecting a network |
-|---|---|
-| ![Home](docs/screenshots/home.jpg) | ![Connect a channel](docs/screenshots/connect-networks.jpg) |
-
-The screenshots use the demo workspace, a bakery I made up.
+![The SudoHook home page](docs/screenshots/home.jpg)
 
 ## What it does
 
@@ -138,6 +130,8 @@ keeps posts private until its audit, and YouTube can keep uploads private until 
 
 In the app, the networks that aren't set up yet appear in grey. Click one to see what's missing.
 
+![Connecting a network](docs/screenshots/connect-networks.jpg)
+
 ## How the code is organised
 
 - `src/worker/`: the server, written in TypeScript with [Hono](https://hono.dev). Each network has its own file in
@@ -159,7 +153,7 @@ me get to the end of my degree. A star on the repo or sharing it also helps a lo
 Network logos come from [Simple Icons](https://simpleicons.org) (CC0), except LinkedIn from
 [Font Awesome Free](https://fontawesome.com) (CC BY 4.0) and OpenAI from
 [Lobe Icons](https://github.com/lobehub/lobe-icons) (MIT). They belong to their companies and are only there to show
-which network is which. The photos on the home page are from [Unsplash](https://unsplash.com). The demo pictures were
+which network is which. The photos in the banner and on the home page are from [Unsplash](https://unsplash.com). The demo pictures were
 made for this project. The font is [Figtree](https://fonts.google.com/specimen/Figtree) (OFL).
 
 ## License
